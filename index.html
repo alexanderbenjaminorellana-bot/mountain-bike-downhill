@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain Bike Downhill</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container">
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div class="info">
+        <span>VELOCIDAD</span>
+        <strong id="speed">0 km/h</strong>
+      </div>
+      <div class="info">
+        <span>DISTANCIA</span>
+        <strong id="distance">0 m</strong>
+      </div>
+    </div>
+
+    <div id="start-screen">
+      <h1>MOUNTAIN BIKE</h1>
+      <p>DOWNHILL CHALLENGE</p>
+      <button id="start-button">COMENZAR</button>
+      <button id="tetris-menu-button">TETRIS</button>
+    </div>
+
+    <div id="game-over" class="hidden">
+      <h1>¡CAÍSTE!</h1>
+      <p id="final-distance"></p>
+      <button id="restart-button">REINTENTAR</button>
+    </div>
+
+    <div id="controls">
+      <button id="left">◀</button>
+      <button id="right">▶</button>
+    </div>
+
+    <!-- PANTALLA TETRIS -->
+    <div id="tetris-screen" class="hidden">
+      <h1>TETRIS</h1>
+      <p>Puntos: <span id="tetris-score">0</span></p>
+
+      <canvas id="tetris-canvas" width="300" height="600"></canvas>
+
+      <div id="tetris-controls">
+        <button id="tetris-left">◀</button>
+        <button id="tetris-rotate">⟳</button>
+        <button id="tetris-right">▶</button>
+        <button id="tetris-down">▼</button>
+      </div>
+
+      <button id="tetris-back">VOLVER</button>
+    </div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
